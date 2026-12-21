@@ -1,16 +1,64 @@
-# React + Vite
+# StudyHub 🎓
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A Student-Focused Academic Workspace**
 
-Currently, two official plugins are available:
+StudyHub is a web-based student workspace designed to bring academic resources, assignments, achievements, and student activities together in one organised platform.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚧 **Status: Work in Progress**
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Dashboard:** Overview of academic activities and progress.
+- **My Materials:** Upload and organise study materials.
+- **Assignments:** Create, track, and manage assignments.
+- **STRIDE Progress:** View a student-focused STRIDE progress interface.
+- **Student Workspace:** A central place for academic activities and achievements.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- Tailwind CSS
+- Vite
+- Lucide React
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/gopika3639m-rgb/StudyHub.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd StudyHub
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal.
+
+## 📌 Current Development
+
+StudyHub is actively being developed. More features, improvements, and functionality will be added in future updates.
+
+## 👩‍💻 Developer
+
+Created by **Gopika**
+
+---
+
+*Built for students, by students.*
+
